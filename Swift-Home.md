@@ -28,3 +28,9 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
   * 컴포턴트를 클릭하고 컨트롤키와 함께 `scene` 상단, 하단, 좌측, 우측 중 하나에 위치로 드래그&드롭하면 스크린 사이즈에 관계없이 동적으로 배치될 수 있도록 `leading`, `trailing`, `top`, `bottom`을 container margin, layout guide 로 맞출 수 있다. 간편하게 된다!!!!
   * 그 외에도 뭔가 있음.
   * constraints 라고 부르는 건가? `storyboard`에 `document outline` 을 통해서도 볼 수 있다. (단축키가 없네.. Edit > Show/Hide Document Outline으로 보면 됨)
+* 드래그&드롭을 통해 `scene`에 놓은 컴포넌트는 드래그&드롭을 통해 관련된 UIViewController에 outlet(?) 뭔가를 할 수 있다.
+ * 우측클릭을 통해서도 볼 수 있고 설정할 수 있다.
+
+
+`!` : exclamation mark
+`OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)

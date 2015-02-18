@@ -11,9 +11,6 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 * Outlet이 뭔지 궁금하다. XCode에서 UI 컴포넌트와 코드를 연결시킬 때 간간히 용어가 보였던 것 같다.
 
 ### 배운 것
-
-**XCode**
-
 * playground가 있어서 간단하게 swift를 맛볼 수 있다.
  * `!`, `?`의 차이가 궁금할 때와 같이 이런걸로 간단하게 해볼 수 있다.
 * storyboard 이거 특이하다.
@@ -31,9 +28,9 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 * 드래그&드롭을 통해 `scene`에 놓은 컴포넌트는 드래그&드롭을 통해 관련된 UIViewController에 outlet(?) 뭔가를 할 수 있다.
  * 우측클릭을 통해서도 볼 수 있고 설정할 수 있다.
 
-
 `!` : exclamation mark
 `OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)
 
-
 `swift`는 `scala`와 비슷한 점으로는 `type inference` 그외에 `!`(exclamation mark)는 Option 같은 넘이다.
+
+오늘은 그냥 여기까지~

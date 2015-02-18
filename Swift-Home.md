@@ -20,8 +20,11 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
  * 화면 하나하나를 `scene`이라고 부르는 것 같다.
  * `scene`을 더블클릭하면 확대된다. 반대로 백그라운드를 더블클릭하면 축소된다.
 * 좌측에 navigator가 뜨는데 이를 CMD+0로 show/hide 할 수 있다.
-* `project navigator`부터 `report navigator`까지 CMD+1 ~ 8 단축키로 볼 수 있다. CMD+0과 함께 콤보로 화면을 넓게 쓸 수 있을 것 같다.
+* `project navigator`부터 `report navigator`까지 `CMD+1 ~ 8` 단축키로 볼 수 있다. `CMD+0`과 함께 콤보로 화면을 넓게 쓸 수 있을 것 같다.
 * 우측 끝에 `show the assistant editor`를 통해 `scene`과 관련 `ViewController`를 함께 보여주는 것 같다.(?)
-* CTRL+ALT+CMD+3 (Show the object library)를 통해 scene에 드래그&드롭으로 레이아웃을 구성할 수 있다.
- * 배치와 크기 조정을 드래그&드롭으로 가능하고 ALT+CMD+4 (attribute inspector)로 컴포넌트에대한 속성설정이 가능해진다.
-
+* `CTRL+ALT+CMD+3` (Show the object library)를 통해 scene에 드래그&드롭으로 레이아웃을 구성할 수 있다.
+ * 배치와 크기 조정을 드래그&드롭으로 가능하고 `ALT+CMD+4` (attribute inspector)로 컴포넌트에대한 속성설정이 가능해진다.
+ * `scene`에 올려둔 컴포넌트(라고 부르는지는 모르겠지만)를 `CTRL`키와 함께 누르면 뭔가를 할 수 있다.
+  * 컴포턴트를 클릭하고 컨트롤키와 함께 `scene` 상단, 하단, 좌측, 우측 중 하나에 위치로 드래그&드롭하면 스크린 사이즈에 관계없이 동적으로 배치될 수 있도록 `leading`, `trailing`, `top`, `bottom`을 container margin, layout guide 로 맞출 수 있다. 간편하게 된다!!!!
+  * 그 외에도 뭔가 있음.
+  * constraints 라고 부르는 건가? `storyboard`에 `document outline` 을 통해서도 볼 수 있다. (단축키가 없네.. Edit > Show/Hide Document Outline으로 보면 됨)

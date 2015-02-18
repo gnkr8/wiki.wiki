@@ -34,3 +34,6 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 
 `!` : exclamation mark
 `OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)
+
+
+`swift`는 `scala`와 비슷한 점으로는 `type inference` 그외에 `!`(exclamation mark)는 Option 같은 넘이다.

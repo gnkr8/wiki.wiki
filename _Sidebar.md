@@ -3,8 +3,8 @@
 ### [[Swift Home|Swift Home]]
 ### [[Scala Home|Scala]]
 
-## Infrastructures
-### Logs
+## [[Infrastructures Home]]
+### [[Logs Home]]
 
 ## Mobile Dev.
 ### [[Android Home]]

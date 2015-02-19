@@ -28,9 +28,15 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 * 드래그&드롭을 통해 `scene`에 놓은 컴포넌트는 드래그&드롭을 통해 관련된 UIViewController에 outlet(?) 뭔가를 할 수 있다.
  * 우측클릭을 통해서도 볼 수 있고 설정할 수 있다.
 
-`!` : exclamation mark
-`OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)
+
+* `!` : exclamation mark
+* `OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)
 
 `swift`는 `scala`와 비슷한 점으로는 `type inference` 그외에 `!`(exclamation mark)는 Option 같은 넘이다.
 
 오늘은 그냥 여기까지~
+
+**2015.02.19**
+
+오늘은 설날.
+

@@ -11,6 +11,8 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 * Outlet이 뭔지 궁금하다. XCode에서 UI 컴포넌트와 코드를 연결시킬 때 간간히 용어가 보였던 것 같다.
 
 ### 배운 것
+**XCode**
+
 * playground가 있어서 간단하게 swift를 맛볼 수 있다.
  * `!`, `?`의 차이가 궁금할 때와 같이 이런걸로 간단하게 해볼 수 있다.
 * storyboard 이거 특이하다.
@@ -27,10 +29,11 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
   * constraints 라고 부르는 건가? `storyboard`에 `document outline` 을 통해서도 볼 수 있다. (단축키가 없네.. Edit > Show/Hide Document Outline으로 보면 됨)
 * 드래그&드롭을 통해 `scene`에 놓은 컴포넌트는 드래그&드롭을 통해 관련된 UIViewController에 outlet(?) 뭔가를 할 수 있다.
  * 우측클릭을 통해서도 볼 수 있고 설정할 수 있다.
+* `OPTION`키를 누르면 `?`로 커서가 바뀌면서 코드에 커서를 가져가면 문서화된 화면을 보여준다. (좋다..!!!)
 
+**Swift**
 
 * `!` : exclamation mark
-* `OPTION`를 누르면 `?`표가 뜨면서 문서화된 화면을 보여준다. (좋다..!!!)
 
 `swift`는 `scala`와 비슷한 점으로는 `type inference` 그외에 `!`(exclamation mark)는 Option 같은 넘이다.
 
@@ -39,4 +42,37 @@ iOS/OSX 관련해서는 개발 경험이 전무한데 책 보면서 공부하는
 **2015.02.19**
 
 오늘은 설날.
+
+**Swift**
+
+* swift에서 `@`으로 시작하는 경우는 `attribute`라고 부르는 것 같다. `IBOutlet attribute`인 갑다.
+ * IBAction, IBOutlet은 runtime에 영향을 주는 것 같지 않다. 그냥 Xcode Builder간 연결고리 정도로 보면 되는건가 싶다.
+* swift에도 anonymous function을 지원하는 것 같다.
+
+```swift
+{ (`parameters`) -> `return type` in return `statements`}
+```
+
+**sum**함수를 예로 들면
+
+```swift
+var sum = {
+  (x: Int, y: Int) -> Int in return x + y
+}
+```
+
+`swift`는 `higher-order function`을 지원한다. 더불어 `type inference`가 가능하니... `anonymous function` 표기법이 더 간단해진다.
+
+타입추론이 가능해지면 파라메터의 타입과 리턴 타입을 생략할 수 있고 더욱 간단한 표기법도 가능하다.
+```swift
+func perform(fn: (Int, Int) -> Int) {
+  return fn(20, 4)
+}
+
+perform(sum)
+perform({ $0 + $1 })
+perform({(x, y) in return x + y})
+```
+
+함수를 반환하는 것도 해보려고 하는데 계속 XCode가 죽어서 나중에 해보는걸로!
 
